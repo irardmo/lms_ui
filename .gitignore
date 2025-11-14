@@ -1,0 +1,10 @@
+# Log files
+*.log
+
+# IDE files
+.idea/
+.vscode/
+
+# Composer dependencies
+vendor/
+composer.lock
